@@ -5,7 +5,7 @@ const path = require('node:path');
 
 const base = '/research/';
 const assets = '/assets/research/';
-const portrait = assets + 'portrait.jpg';
+const portrait = assets + 'profile-illustration.png';
 const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[char]));
@@ -29,8 +29,8 @@ function renderProfile(profile) {
   }).join('');
 
   return `<aside class="profile" aria-label="Profile">
-    <img class="portrait" src="${portrait}" width="500" height="500"
-      alt="Portrait of ${escapeHtml(profile.name)}">
+    <img class="portrait" src="${portrait}" width="597" height="892"
+      alt="Illustrated profile avatar">
     <div class="profile-body">
       <h1>${escapeHtml(profile.name)} <span lang="zh-CN">${escapeHtml(profile.chineseName)}</span></h1>
       <p class="role">${escapeHtml(profile.role)}</p>
