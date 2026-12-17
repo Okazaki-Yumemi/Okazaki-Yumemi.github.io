@@ -9,6 +9,13 @@ for(const page of ['','manuscripts/','projects/','writing/','contact/']){
  assert.equal($('link[rel=canonical]').length,1);
  assert(!/REIMU|SpecterHybrid|SpeQuit|FP32|Numerical|Stability|When Cache State/i.test(html));
  assert(!/\.pdf|arxiv|doi\.org/.test(html));
+ if(page==='' || page==='manuscripts/'){
+  const papers=$('.paper');
+  const pending=papers.filter((_,el)=>/under review/i.test($(el).find('.status').text()));
+  assert.ok(pending.length>=2);
+  assert.equal(pending.find('.authors, a, img, [data-id]').length,0);
+  assert.doesNotMatch(pending.text(),/undefined|submission ID/i);
+ }
  for(const a of $('a[href]').toArray())assert(!$(a).attr('href').startsWith('//'));
 }
 const $=load(fs.readFileSync(base+'index.html','utf8'));

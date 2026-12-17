@@ -28,10 +28,14 @@
   ],
   "manuscripts": [
     {
-      "title": "Research in progress",
-      "authors": "Peirui Liu, Jiacheng Liu, Wenfeng Wang, Xiaofeng Hou",
+      "title": "Memory-efficient inference",
       "status": "Manuscript under review, 2026.",
-      "summary": "Ongoing work on inference methods and systems for large language models. Further details will be shared when appropriate."
+      "summary": "We study how to serve mixture-of-experts models when their weights exceed the available GPU memory."
+    },
+    {
+      "title": "Language model decoding",
+      "status": "Manuscript under review, 2026.",
+      "summary": "We study how the design of inference systems affects speculative decoding."
     }
   ],
   "projects": [

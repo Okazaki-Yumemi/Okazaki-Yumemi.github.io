@@ -59,7 +59,6 @@ function renderProfile(profile) {
 function renderManuscripts(manuscripts) {
   return manuscripts.map(paper => `<article class="paper">
     <h3>${escapeHtml(paper.title)}</h3>
-    <p class="authors">${escapeHtml(paper.authors)}</p>
     <p class="status">${escapeHtml(paper.status)}</p>
     <p>${escapeHtml(paper.summary)}</p>
   </article>`).join('');
